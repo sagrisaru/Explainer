@@ -4,8 +4,7 @@
 <head>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,325;1,325&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital@0;1&family=Libre+Caslon+Text&family=Roboto+Mono:ital,wght@0,325;1,325&display=swap" rel="stylesheet">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title> Light Reading</title>
@@ -15,17 +14,24 @@
     }
 
 
-.roboto-mono-<uniquifier> {
-  font-family: "Roboto Mono", monospace;
-  font-optical-sizing: auto;
-  font-weight: 325;
+.libre-caslon-text-regular {
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 400;
   font-style: normal;
 }
-    
+
+
+.eb-garamond-<uniquifier> {
+  font-family: "EB Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
 
     body {
       margin: 0;
-      font-family: 'Roboto Mono', monospace;
+      font-family: 'EB Garamond', serif;
       color: #f2f2f2;
       background: #111;
     }
@@ -163,13 +169,35 @@
 
     .box h2 {
       margin: 0 0 .5rem;
-      font-size: 1.4rem;
+      font-size: 2.4rem;
     }
 
     .box p {
       margin: 0;
+      font-size: 1.6rem;
     }
 
+   .step h2 {
+      margin: 0 0 .5rem;
+      font-size: 2.4rem;
+    }
+
+    .step p {
+      margin: 0;
+      font-size: 1.6rem;
+    }
+
+        .layer .caption {
+      position: absolute;
+      bottom: 0rem;
+      left: 0rem;
+      z-index:6;
+      max-width: 60ch;
+      margin: 0;
+      padding: 0.4em 0.7em;
+      font-size: 1.2rem;
+      color: #f0f0f0;
+      }
         /* ===== MOBILE ===== */
     @media (max-width: 768px) {
 
@@ -207,6 +235,10 @@
         padding-top: 1.5rem;
       }
 
+  
+
+
+
       /* Fixed backgrounds don't work on iPhones */
       header,
       footer {
@@ -215,7 +247,6 @@
     }
   </style>
 </head>
-
 <body>
 
   <section class="scrolly">
@@ -226,64 +257,65 @@
        The colored gradients are just placeholders. -->
     <div class="graphic">
       <div class="layer is-visible" data-layer="0" style="background-image: url('Image\ 0.png')"></div>
-      <div class="layer left" data-layer="1" style="background-image: url('Image\ 1.jpg')"></div>      
-      <div class="layer left" data-layer="2" style="background-image: url('Image\ 2.png')"></div>
-      <div class="layer left" data-layer="3" style="background-image: url('Image\ 3.jpeg')"></div>
-      <div class="layer" data-layer="4" style="background-image: url('Image\ 4.png')"></div>
-      <div class="layer" data-layer="5" style="background-image: url('Image\ 5.jpg')"></div>
-      <div class="layer" data-layer="6" style="background-image: url('Image\ 6.jpg')"></div>
-      <div class="layer left" data-layer="7" style="background-image: url('Image\ 7.jpg')"></div>
-      <div class="layer left" data-layer="8" style="background-image: url('Image\ 8.jpg')"></div>
-      <div class="layer" data-layer="9" style="background-image: url('Image\ 9.jpg')"></div>
-      <div class="layer left" data-layer="10" style="background-image: url('Image\ 10.jpg')"></div>
-      <div class="layer left" data-layer="11" style="background-image: url('Image\ 11.jpg')"></div>
-      <div class="layer left" data-layer="12" style="background-image: url('Image\ 12.png')"></div>
-      <div class="layer" data-layer="13" style="background-image: url('Image\ 13.jpg')"></div>
-      <div class="layer left" data-layer="14" style="background-image: url('Image\ 14.png')"></div>
-      <div class="layer left" data-layer="15" style="background-image: url('Image\ 15.jpg')"></div>
-      <div class="layer collage" data-layer="16"> <!---put in the correct photos-->
+      <div class="layer" data-layer="1" style="background-image: url('Image\ 1.jpg')"><p class="caption">Carina Nebula Complex (Roman)</p></div>
+      <div class="layer left" data-layer="2" style="background-image: url('Image\ 2.png')"><p class="caption">Binary star HD96755 (Hubble)</p></div>
+      <div class="layer left" data-layer="3" style="background-image: url('Image\ 3.jpeg')"><p class="caption">Pillars of Creation, Eagle Nebula (Hubble)</p></div>
+      <div class="layer" data-layer="4" style="background-image: url('Image\ 4.png')"><p class="caption">Cosmic Cliffs, Carina Nebula (Webb)</p></div>
+      <div class="layer" data-layer="5" style="background-image: url('Image\ 5.jpg')"><p class="caption">Star-forming region N159 (Webb)</p></div>
+      <div class="layer" data-layer="6" style="background-image: url('Image\ 6.jpg')"><p class="caption">Red Spider Nebula, NGC 6537 (Webb)</p></div>
+      <div class="layer left" data-layer="7" style="background-image: url('Image\ 7.jpg')"><p class="caption">Cat’s Paw Nebula, NGC 6334 (Webb)</p></div>
+      <div class="layer left" data-layer="8" style="background-image: url('Image\ 8.jpg')"><p class="caption">Herbig-Haro 49/50 (Webb)</p></div>
+      <div class="layer" data-layer="9" style="background-image: url('Image\ 9.jpg')"><p class="caption">Sextans A (Webb)</p></div>
+      <div class="layer left" data-layer="10" style="background-image: url('Image\ 10.jpg')"><p class="caption">James Webb Space Telescope mirror</p></div>
+      <div class="layer left" data-layer="11" style="background-image: url('Image\ 11.jpg')"><p class="caption">James Webb Space Telescope lens removal</p></div>
+      <div class="layer left" data-layer="12" style="background-image: url('Image\ 12.png')"><p class="caption">The Milky Way in visible and infrared light (Gaia)</p></div>
+      <div class="layer" data-layer="13" style="background-image: url('Image\ 13.jpg')"><p class="caption">Bullet Cluster (Webb)</p></div>
+      <div class="layer left" data-layer="14" style="background-image: url('Image\ 14.png')"><p class="caption">Bullet Cluster (Webb)</p></div>
+      <div class="layer left" data-layer="15" style="background-image: url('Image\ 15.jpg')"><p class="caption">IC 348 (Webb)</p></div>
+      <div class="layer left" data-layer="16" style="background-image: url('Image\ 15b.jpg')"><p class="caption">Leo P (Webb)</p></div>
+      <div class="layer collage" data-layer="17"> <!---put in the correct photos-->
         <img src="Image 16a.png" alt="">
         <img src="Image 16b.jpg" alt="">
         <img src="Image 16c.jpg" alt="">
         <img src="Image 16d.jpg" alt="">
       </div>
-      <div class="layer" data-layer="17" style="background-image: url('Image\ 17.png')"></div>
-      <div class="layer left" data-layer="18" style="background-image: url('Image\ 18.png')"></div>
-      <div class="layer left" data-layer="19" style="background-image: url('Image\ 19.png')"></div>
-      <div class="layer collage" data-layer="20"> <!---put in the correct photos-->
+      <div class="layer" data-layer="18" style="background-image: url('Image\ 17.png')"><p class="caption">Protostar EC53 (circled), Serpens Nebula (Webb)</p></div>
+      <div class="layer left" data-layer="19" style="background-image: url('Image\ 18.png')"><p class="caption">Protostar EC53 (circled), Serpens Nebula (Webb)</p></div>
+      <div class="layer left" data-layer="20" style="background-image: url('Image\ 19.png')"><p class="caption">Serpens Nebula (Webb)</p></div>
+      <div class="layer collage" data-layer="21"> <!---put in the correct photos-->
         <img src="Image 20a.jpg" alt="">
         <img src="Image 20b.jpg" alt="">
         <img src="Image 20c.jpg" alt="">
       </div>
-      <div class="layer left" data-layer="21" style="background-image: url('Image\ 21.jpg')"></div>
-      <div class="layer" data-layer="22" style="background-image: url('Image\ 22.jpg')"></div>
-      <div class="layer collage" data-layer="23"> <!---put in the correct photos-->
+      <div class="layer left" data-layer="22" style="background-image: url('Image\ 21.jpg')"><p class="caption">NGC 6072 (Webb)</p></div>
+      <div class="layer" data-layer="23" style="background-image: url('Image\ 22.jpg')"><p class="caption">Helix Nebula (Webb)</p></div>
+      <div class="layer collage" data-layer="24"> <!---put in the correct photos-->
         <img src="Image 23a.png" alt="">
         <img src="Image 23b.png" alt="">
         <img src="Image 23c.jpg" alt="">
       </div>
-      <div class="layer left" data-layer="24" style="background-image: url('Image\ 24.png')"></div>
-      <div class="layer left" data-layer="25" style="background-image: url('Image\ 25.png')"></div>
-      <div class="layer collage" data-layer="26"> <!---put in the correct photos-->
+      <div class="layer left" data-layer="25" style="background-image: url('Image\ 24.png')"><p class="caption">Pismis 24 (Webb)</p></div>
+      <div class="layer left" data-layer="26" style="background-image: url('Image\ 25.png')"><p class="caption">Sagittarius B2 (Webb)</p></div>
+      <div class="layer collage" data-layer="27"> <!---put in the correct photos-->
         <img src="Image 26a.png" alt="">
         <img src="Image 26b.png" alt="">
         <img src="Image 26c.png" alt="">
         <img src="Image 26d.jpg" alt="">
       </div>
-      <div class="layer" data-layer="27" style="background-image: url('Image\ 27.png')"></div>
-      <div class="layer" data-layer="28" style="background-image: url('Image\ 28.jpg')"></div>
-      <div class="layer" data-layer="29" style="background-image: url('Image\ 29.png')"></div>
-      <div class="layer collage" data-layer="30"> <!---put in the correct photos-->
+      <div class="layer" data-layer="28" style="background-image: url('Image\ 27.png')"><p class="caption">Centaurus A (Webb)</p></div>
+      <div class="layer" data-layer="29" style="background-image: url('Image\ 28.jpg')"><p class="caption">Sextans A (Webb)</p></div>
+      <div class="layer" data-layer="30" style="background-image: url('Image\ 29.png')"><p class="caption">Cigar Galaxy, M82 (Webb)</p></div>
+      <div class="layer collage" data-layer="31"> <!---put in the correct photos-->
         <img src="Image 30a.jpg" alt="">
         <img src="Image black.png" alt="">
         <img src="Image black.png" alt="">      
         <img src="Image 30b.jpg" alt="">
       </div>
-      <div class="layer left" data-layer="31" style="background-image: url('Image\ 31.jpg')"></div>
-      <div class="layer left" data-layer="32" style="background-image: url('Image\ 32.png')"></div>
-      <div class="layer is-visible" data-layer="33" style="background-color: #000;"></div>
-      <div class="layer" data-layer="34" style="background-image: url('Image\ 34.jpg')"></div>
-      <div class="layer" data-layer="35" style="background-image: url('Image\ 35.jpg')"></div>
+      <div class="layer left" data-layer="32" style="background-image: url('Image\ 31.jpg')"><p class="caption">Bullet Cluster (Webb)</p></div>
+      <div class="layer left" data-layer="33" style="background-image: url('Image\ 32.png')"><p class="caption">Pandora’s Cluster, Abell 2744 (Webb)</p></div>
+      <div class="layer is-visible" data-layer="34" style="background-color: #000;"></div>
+      <div class="layer" data-layer="35" style="background-image: url('Image\ 34.jpg')"><p class="caption">Large Magellanic Cloud (Roman)</p></div>
+      <div class="layer" data-layer="36" style="background-image: url('Image\ 35.jpg')"><p class="caption">NGC 6440 (Webb)</p></div>
 
 
 
@@ -294,20 +326,20 @@
     <div class="steps">
       <div class="step title" data-step="0">
         <div>
-          <h1>Light Reading</h1>
+          <h1>LIGHT READING</h1>
           <h2>A deep dive into photos of space</h2>
           <p>Saskia Grisaru</p>
         </div>
       </div>
-       <div class="step right" data-step="1">
+       <div class="step" data-step="1">
         <div class="box">
           <p>On December 7, NASA publicly <a
-              href="https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">unveiled</a> the first images taken by the Nancy Grace Roman Space Telescope, marking the latest entry in a decades-long, visually-stunning photographic legacy. As the public release suggests, these images are not made for scientists alone: they’re made for the rest of us, too, and with some direction, we can all learn to read their visual signatures.</p>
+              href="https://science.nasa.gov/mission/roman-space-telescope/first-images/" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">unveiled</a> the first images taken by the Nancy Grace Roman Space Telescope, marking the latest entry in a decades-long, visually-stunning scientific legacy. But these images are not made for scientists alone: they’re made for the rest of us, too, and with some direction, we can all learn to read their visual signatures.</p>
         </div>
       </div>     
       <div class="step right" data-step="2">
         <div class="box">
-          <p>It began with the launch of the Hubble Space Telescope, in 1990. This was the first image taken by Hubble.  <a
+          <p>This is not the first time that images from a new space telescope have captured the public imagination. The same thing happened in 1990, when the Hubble Space Telescope was launched. This was the first image taken by Hubble.  <a
               href="https://www.bbc.com/videos/cyer6244j6xo" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">Broadcast</a> on BBC, it reached millions of people. Joe DePasquale,
             then about 10 years old, was among them.</p>
         </div>
@@ -315,13 +347,13 @@
       <div class="step right" data-step="3">
         <div class="box">
           <p>NASA recognized the value in releasing images from the publicly-funded telescope to the public. Over the
-            following months and years, the space agency published more photos, of better quality (thanks to a manufacturing <a
+            following months and years, they published more photos, of better quality (thanks to a manufacturing <a
               href="https://science.nasa.gov/mission/hubble/observatory/design/optics/hubbles-mirror-flaw/" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">fix</a>). These photos filled DePasquale with curiosity and awe.</p>
         </div>
       </div>
       <div class="step" data-step="4">
         <div class="box">
-          <p>Three decades later, DePasquale would himself have a hand in the first images from Hubble’s successor: the
+          <p>Three decades later, DePasquale would himself have a hand in producing the first images from Hubble’s successor: the
             James Webb Space Telescope, launched in 2021. A visual developer, <a
               href="https://jdepasquale.com" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">DePasquale</a> works at the <a
               href="https://www.stsci.edu/home" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">Space Telescope
@@ -333,12 +365,13 @@
           <p>Fundamentally, images of space are scientific documents of “paramount importance,” said <a
               href="https://www.iau.org/IAU/Shared_Content/Contacts/ContactLayouts/Profile.aspx?ID=38500" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">Lukas Furtak</a>, who
             researches galaxy clusters at the University of Texas at Austin. The only way we can observe the universe is
-            through light, and through images we capture that light, Furtak explained.</p>
+            through light, and through images we capture that light, Furtak explained. (Even radio astronomy captures light at its longest wavelengths: radio waves. Radio telescopes work <a
+              href="https://public.nrao.edu/news/silent-as-the-night-why-radio-astronomy-doesnt-listen-to-the-sky/" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">differently</a> than optical telescopes like Webb or Roman, however.)</p>
         </div>
       </div>
       <div class="step" data-step="6">
         <div class="box">
-          <p>But this scientific perspective is fundamentally inseparable from a non-scientific one. Images of space
+          <p>But this scientific perspective is inseparable from a non-scientific one. Images of space
             are the public face of astronomy, a means for humans to connect to and marvel at the beauty of the cosmos.
           </p>
         </div>
@@ -370,8 +403,8 @@
 
       <div class="step right" data-step="11">
         <div class="box">
-          <p>Tens of scientists and visual developers work to translate the data that Webb receives—photons of light captured by cameras—into colors that we can see. “The colors are a translation, like translating a language into something we can understand with our perception,” said <a
-              href="https://science.jpl.nasa.gov/people/klaus-pontoppidan/" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">Klaus Pontoppidan</a>, a senior research scientist at NASA Jet Propulsion Laboratory.</p>
+          <p>Tens of scientists and visual developers work to translate the data that Webb receives—photons of light captured by cameras—into colors we can see. “The colors are a translation, like translating a language into something we can understand with our perception,” said <a
+              href="https://science.jpl.nasa.gov/people/klaus-pontoppidan/" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">Klaus Pontoppidan</a>, a senior research scientist at NASA Jet Propulsion Laboratory. What they show us is not what is actually there—we’re not capable of seeing what is actually there.</p>
         </div>
       </div>
 
@@ -384,92 +417,98 @@
 
       <div class="step" data-step="13">
         <div class="box">
-          <p>Infrared telescopes also allow us to see farther back in time and space than we ever have. Objects farther away in the universe undergo a process called “redshifting,” by which the waves of light they emit are stretched, pulled into the infrared range, as the universe expands. Infrared telescopes enable us to see redshifted objects from the early universe, Furtak said.</p>
+          <p>Infrared telescopes also allow us to see farther back in time and space than we ever have. Objects farther away in the universe undergo a process called “redshifting,” by which the waves of light they emit are stretched and pulled into the infrared range as the universe expands. Infrared telescopes enable us to see redshifted objects from the early universe, Furtak said.</p>
         </div>
       </div>
 
       <div class="step right" data-step="14">
         <div class="box">
           <p>Webb is the largest and highest-resolution infrared telescope. Every telescope functions differently from the others, so it’s hard to compare images between them. Webb's images can be distinguished by a characteristic 6-pronged star, which denotes how its mirror diffracts light and is like a “visual signature,” said <a
-              href="https://www.linkedin.com/in/alyssa-pagan-058170144/" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">Alyssa Pagan</a>, another science visual developer working at Space Telescope.</p>
+              href="https://www.linkedin.com/in/alyssa-pagan-058170144/" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">Alyssa Pagan</a>, another science visual developer working at Space Telescope. (Roman’s stars, by contrast, have 12 spikes.)</p>
         </div>
       </div>
 
       <div class="step right" data-step="15">
         <div class="box">
-          <p>Objects in space leave their own signatures. Our eyes are very good at picking out these patterns, like the difference between a star and more nebulous gas and dust, Smercina said. The universe is “very fractal,” DePasquale said, meaning that the patterns replicate themselves across different scales. From images of protostars measuring less than a single light year across, to images of galaxy clusters several millions of light years wide, these patterns dis- and reassemble, in tune with physical processes at play everywhere in the universe.</p>
+          <p>Objects in space leave their own signatures. Our eyes are very good at picking out these patterns, like the difference between a star and more nebulous gas and dust, Tufts' Smercina said. The universe is “very fractal,” DePasquale added, meaning that the patterns replicate themselves across different scales. From images of protostars measuring less than a single light year across, to images of galaxy clusters several million light years wide, these patterns dis- and reassemble, in tune with physical processes at play everywhere in the universe.</p>
         </div>
       </div>
 
-      <div class="step" data-step="16">
+      <div class="step right" data-step="16">
+        <div class="box">
+          <p>Here are some photos of space that span these physical scales, and some tips on how to recognize and understand their visual signatures:</p>
+        </div>
+      </div>
+
+      <div class="step" data-step="17">
         <div class="box">
           <h2>PROTOSTARS</h2>
         </div>
       </div>
 
-      <div class="step" data-step="17">
+      <div class="step" data-step="18">
         <div class="box">
           <p>Protostars are newborn stars at the very earliest stage of birth. A star is born when clouds of hot gas coalesce, and afterwards, it spends the rest of its lifetime releasing gas and dust back into space. Protostars are still heavily enshrouded in their natal nebulae, said <a
               href="https://science.psu.edu/astro/people/kll207" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">Kevin Luhman</a>, a specialist in brown dwarfs at Pennsylvania State University.</p>
         </div>
       </div>
 
-      <div class="step right" data-step="18">
+      <div class="step right" data-step="19">
         <div class="box">
-          <p>Dust, which is cool, tends to emit light at long, low-energy infrared wavelengths. Because cooler light is redder in the visible spectrum—a redder flame is cooler than a bluer one—scientists assign red tones to cooler light in infrared, too, Luhman explained. When protostars like the one circled here shine through the dust, they appear redder, just as the sun appears red when there’s smoke in the air.</p>
+          <p>As such, images of protostars typically feature dust. Dust, which is cool, tends to emit light at long, low-energy infrared wavelengths. Because cooler light is redder in the visible spectrum—a redder flame is cooler than a bluer one—scientists assign red tones to cooler light in infrared, too, Penn State's Luhman explained. When protostars like the one circled here shine through the dust, they appear redder, just as the sun appears red when there’s smoke in the air.</p>
         </div>
       </div>
 
-      <div class="step right" data-step="19">
+      <div class="step right" data-step="20">
         <div class="box">
-          <p>Conversely, bluer nebulae have shorter wavelengths and higher energy, meaning that they correspond to gas that is either hotter than the dust, or closer to us, or both.</p>
+          <p>This same image also features gas, visible here as blue nebulae. The blue tones indicate that these substances have shorter wavelengths and higher energy than the redder dust, meaning that they correspond to gas that is either hotter than the dust, or closer to us, or both.</p>
         </div>
       </div>      
 
-      <div class="step" data-step="20">
+      <div class="step" data-step="21">
         <div class="box">
           <h2>PLANETARY NEBULAE</h2>
         </div>
       </div>      
 
-      <div class="step right" data-step="21">
+      <div class="step right" data-step="22">
         <div class="box">
           <p>Planetary nebulae are regions of gas and dust sloughed off by a dying star. Photos of them showcase the gas and dust radiating outwards.</p>
         </div>
       </div>  
  
-      <div class="step" data-step="22">
+      <div class="step" data-step="23">
         <div class="box">
           <p>This image shows a close-up of the gas and dust from the Helix Nebula, formed into knots and pushed away from the center by stellar winds emanating from the dying star. Hot, blue stars shine in the foreground.</p>
         </div>
       </div>  
 
-      <div class="step" data-step="23">
+      <div class="step" data-step="24">
         <div class="box">
           <h2>STAR-FORMING REGIONS</h2>
         </div>
       </div>  
 
-      <div class="step right" data-step="24">
+      <div class="step right" data-step="25">
         <div class="box">
           <p>Images of star-forming regions capture the dense, cold clouds of dust and gas within which stars form. They feature stars, gas and dust interacting.</p>
         </div>
       </div>  
 
-      <div class="step" data-step="25">
+      <div class="step" data-step="26">
         <div class="box">
           <p>Sagittarius B2, pictured here, is a star-forming region in our own galaxy. The pockets of reddish gas are hydrogen, said <a
               href="https://adamgginsburg.com" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">Adam Ginsburg</a>, who researches cluster formation at the University of Florida. Hydrogen glows when heat from nearby massive stars cause it to ionize, losing an electron and emitting light.</p>
         </div>
       </div>  
 
-      <div class="step" data-step="26">
+      <div class="step" data-step="27">
         <div class="box">
           <h2>GALAXIES</h2>
         </div>
       </div>  
 
-      <div class="step" data-step="27">
+      <div class="step" data-step="28">
         <div class="box">
           <p>Galaxies are massive systems made up of stars, gas, dust and dark matter all bound together by gravity. The coalescence of all that matter typically flattens out into a disk, <a
               href="https://www.cfa.harvard.edu/index.php/research/topic/disks" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">conserving</a> angular momentum. Large galaxies like this one, Centaurus A, have a supermassive black hole at their center, invisible but for the effect that it has on its surroundings, explained <a
@@ -477,54 +516,54 @@
         </div>
       </div>  
 
-      <div class="step" data-step="28">
+      <div class="step" data-step="29">
         <div class="box">
           <p>The definition of a galaxy is a little controversial, said Tarantino, because scientists don’t agree on a minimum size. This galaxy is a dwarf galaxy, which tend to have “irregular, clumpy, weird-looking morphologies,” she said.</p>
         </div>
       </div> 
 
-      <div class="step" data-step="29">
-        <div class="box">
-          <p>M82 is more typical in shape, with a dense starry and dusty core and stars spiraling outwards. The prominent outflow of gas and dust from either side indicate intense star formation in the center of the galaxy, Smercina said. The outer, redder dust is made up of polycyclic aromatic hydrocarbons, or PAHs, which are also produced in smoke on Earth. They’re probably the reason that space <a
-              href="https://www.space.com/what-does-space-smell-like" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">smells</a> like gunpowder and burnt steak.</p>
-        </div>
-      </div> 
-
       <div class="step" data-step="30">
         <div class="box">
-          <h2>GALAXY CLUSTERS AND DEEP FIELDS</h2>
+          <p>M82 is more typical in shape, with a dense starry and dusty core and stars spiraling outwards. The prominent outflow of gas and dust from either side indicate intense star formation in the center of the galaxy, Smercina said. The outer, redder dust is made up of polycyclic aromatic hydrocarbons, or PAHs, which are also produced in smoke on Earth. They’re probably the reason that space <a
+              href="https://www.space.com/what-does-space-smell-like" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">smells</a> like gunpowder and burnt steak. (Not that we can sniff space without dying—astronauts have noticed the smell on their clothing after re-entering spacecraft.)</p>
         </div>
       </div> 
 
       <div class="step" data-step="31">
         <div class="box">
+          <h2>GALAXY CLUSTERS AND DEEP FIELDS</h2>
+        </div>
+      </div> 
+
+      <div class="step" data-step="32">
+        <div class="box">
           <p>Galaxy clusters are groups of hundreds to thousands of individual galaxies held together through gravitational attraction. The deepest images that Webb takes, which can capture these clusters, are produced by aiming the telescope at one area in the sky for hours at a time, so as to gradually reconstitute images of the faintest, farthest light in the universe.</p>
         </div>
       </div> 
 
-      <div class="step right" data-step="32">
+      <div class="step right" data-step="33">
         <div class="box">
-          <p>Deep field shots often incorporate gravitational lensing, a phenomenon caused by objects so massive that they distort space and magnify the light coming from behind them, Furtak said. Gravitational lensing distorts the light seen in this photo of Abell 2744 and also creates a duplicative effect: the little red dot labeled [A,B,C] is the same object copied twice over.</p>
-        </div>
-      </div> 
-
-      <div class="step" data-step="33">
-        <div class="box">
-          <p>Webb has been observing for five years, and could be out for around <a
-              href="https://science.nasa.gov/mission/webb/faqs-full/#h-why-is-webb-optimized-for-near-and-mid-infrared-light" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">20 more</a>. Since its launch, the telescope has provided new insight into known phenomena and even introduced new phenomena entirely. “Each discovery opens new questions,” said Garcia Marin.</p>
+          <p>Deep field shots often incorporate gravitational lensing, a phenomenon caused by objects so massive that they distort space and magnify the light coming from behind them, Texas' Furtak said. Gravitational lensing distorts the light seen in this photo of Abell 2744 and also creates a duplicative effect: the little red dot labeled [A,B,C] is the same object copied twice over.</p>
         </div>
       </div> 
 
       <div class="step" data-step="34">
+        <div class="box">
+          <p>Webb has been observing for five years, and could be out for around <a
+              href="https://science.nasa.gov/mission/webb/faqs-full/#h-why-is-webb-optimized-for-near-and-mid-infrared-light" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">20 more</a>. Since its launch, the telescope has provided new insight into known phenomena and even introduced new phenomena entirely. “Each discovery opens new questions,” said Garcia Marin at Space Telescope.</p>
+        </div>
+      </div> 
+
+      <div class="step" data-step="35">
         <div class="box">
           <p>The new telescope, the Nancy Grace Roman, will serve the same purpose but fill a slightly different niche. Compared to Webb, Roman will take photos of the universe with a larger field of view, much faster. The two telescopes will work <a
               href="https://svs.gsfc.nasa.gov/14891/" style="color: rgb(36, 214, 220)" target="_blank" rel="noopener noreferrer">in conjunction</a>: after Roman surveys broad swaths of sky, Webb’s narrower cameras will be trained on smaller areas to capture greater detail.</p>
         </div>
       </div> 
   
-      <div class="step" data-step="35">
+      <div class="step" data-step="36">
         <div class="box">
-          <p>It’s a “golden age” of astronomy, said Pontoppidan. Everyone—not just astronomers—is reaping the benefits.</p>
+          <p>It’s a “golden age” of astronomy, said NASA's Pontoppidan. Everyone—not just astronomers—is reaping the benefits.</p>
         </div>
       </div>     
 
